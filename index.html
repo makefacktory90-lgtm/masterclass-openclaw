@@ -3,14 +3,106 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>OpenClaw: AI-агент, который взорвал интернет — Lex Fridman Podcast #491 | AI реХаб от Иры&AI</title>
-    <meta name="description" content="Интерактивный урок по мотивам Lex Fridman Podcast #491. Peter Steinberger и OpenClaw: самомодифицирующийся AI-агент, будущее программирования, Codex vs Opus, смерть приложений. Упаковано Ира&AI.">
-    <meta name="keywords" content="Lex Fridman, Peter Steinberger, OpenClaw, AI agent, Codex, Claude, Opus, программирование, AI реХаб, Ира и AI">
-    <meta property="og:title" content="OpenClaw: AI-агент, который взорвал интернет — AI реХаб">
-    <meta property="og:description" content="Интерактивный урок: как один человек создал самый быстрорастущий проект на GitHub. Lex Fridman Podcast #491. Упаковано Ира&AI.">
+    <title>OpenClaw — что это, как работает, зачем нужен | Lex Fridman #491 разбор на русском</title>
+    <meta name="description" content="OpenClaw простым языком: самомодифицирующийся AI-агент, 180 000 звёзд на GitHub. Интерактивный разбор Lex Fridman Podcast #491 с Peter Steinberger. Квиз, таймкоды, глоссарий. На русском.">
+    <meta name="keywords" content="OpenClaw, open claw, openclaw что это, openclaw ai, lex fridman 491, lex fridman openclaw, peter steinberger, ai agent, самомодифицирующийся ai, openclaw github, codex vs opus, claude code, vibe coding, agentic engineering, openclaw на русском, lex fridman на русском">
+    <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large">
+    <link rel="canonical" href="https://iraai.ru/masterclass-openclaw/">
+
+    <!-- Open Graph -->
+    <meta property="og:title" content="OpenClaw — что это и зачем? Разбор Lex Fridman #491 на русском">
+    <meta property="og:description" content="180 000 звёзд на GitHub за считанные дни. AI-агент, который пишет сам себя. Интерактивный урок с квизом и таймкодами.">
     <meta property="og:type" content="article">
     <meta property="og:url" content="https://iraai.ru/masterclass-openclaw/">
-    <link rel="canonical" href="https://iraai.ru/masterclass-openclaw/">
+    <meta property="og:image" content="https://iraai.ru/ira-photo.png">
+    <meta property="og:locale" content="ru_RU">
+    <meta property="og:site_name" content="AI реХАБ — Ира&AI">
+    <meta property="article:published_time" content="2026-02-14">
+    <meta property="article:author" content="Ира Буян">
+    <meta property="article:section" content="AI">
+    <meta property="article:tag" content="OpenClaw">
+    <meta property="article:tag" content="Lex Fridman">
+    <meta property="article:tag" content="AI-агенты">
+
+    <!-- Twitter Card -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="OpenClaw — что это? Разбор Lex Fridman #491 на русском">
+    <meta name="twitter:description" content="Самый быстрорастущий проект на GitHub. AI, который пишет сам себя. Интерактивный урок с квизом.">
+    <meta name="twitter:image" content="https://iraai.ru/ira-photo.png">
+
+    <!-- JSON-LD Structured Data -->
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "Article",
+        "headline": "OpenClaw: что это, как работает и зачем нужен — разбор Lex Fridman #491",
+        "description": "Интерактивный разбор Lex Fridman Podcast #491 с Peter Steinberger. OpenClaw — самомодифицирующийся AI-агент, 180 000 звёзд на GitHub.",
+        "image": "https://iraai.ru/ira-photo.png",
+        "author": {
+            "@type": "Person",
+            "name": "Ира Буян",
+            "url": "https://iraai.ru"
+        },
+        "publisher": {
+            "@type": "Organization",
+            "name": "AI реХАБ",
+            "url": "https://iraai.ru"
+        },
+        "datePublished": "2026-02-14",
+        "dateModified": "2026-02-14",
+        "mainEntityOfPage": "https://iraai.ru/masterclass-openclaw/",
+        "keywords": ["OpenClaw", "Lex Fridman", "Peter Steinberger", "AI agent", "самомодифицирующийся AI", "Codex", "Claude Opus"],
+        "inLanguage": "ru",
+        "isAccessibleForFree": true,
+        "learningResourceType": "interactive lesson",
+        "about": {
+            "@type": "SoftwareApplication",
+            "name": "OpenClaw",
+            "applicationCategory": "AI Agent Framework",
+            "operatingSystem": "Cross-platform"
+        }
+    }
+    </script>
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "FAQPage",
+        "mainEntity": [
+            {
+                "@type": "Question",
+                "name": "Что такое OpenClaw?",
+                "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "OpenClaw — это open-source фреймворк для AI-агентов, созданный Peter Steinberger. Набрал 180 000+ звёзд на GitHub, став самым быстрорастущим проектом в истории платформы. Это самомодифицирующийся AI-агент — он может читать и изменять собственный код."
+                }
+            },
+            {
+                "@type": "Question",
+                "name": "Кто создал OpenClaw?",
+                "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "Peter Steinberger — австрийский разработчик, ранее создатель PSPDFKit. Первый прототип OpenClaw был создан за час путём соединения WhatsApp с Claude Code CLI."
+                }
+            },
+            {
+                "@type": "Question",
+                "name": "Чем отличается Codex 5.3 от Opus 4.6?",
+                "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "По словам Steinberger: Codex 5.3 — это «интроверт»: надёжный, автономный, методичный. Opus 4.6 — «экстраверт»: креативный, быстрый, импульсивный. Оба используются в OpenClaw для разных задач."
+                }
+            },
+            {
+                "@type": "Question",
+                "name": "Что такое Vibe Coding?",
+                "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "Vibe Coding — термин, описывающий интуитивный подход к программированию с AI: разработчик задаёт направление и «вайб», а AI-агент генерирует код. В отличие от Agentic Engineering, не требует чёткого плана."
+                }
+            }
+        ]
+    }
+    </script>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;900&family=Roboto+Mono:wght@300;400;500&display=swap" rel="stylesheet">
 <style>
         *, *::before, *::after { margin: 0; padding: 0; box-sizing: border-box; }
